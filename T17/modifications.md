@@ -1,11 +1,23 @@
-Veille technologique : Bases de données et MySQL
-Auteur : Adam senhaji
-Session de réalisation : S5
-Session préparée : S6 — Persistance des données et MySQL
-Lien public de la slide : [https://docs.google.com/presentation/d/1GLfhE0YTAy3dZtMR96nc8qM6PSfe-UwOUdpbSBuGmnc/edit?slide=id.p#slide=id.p]
-Synthèse de ma veille technologique
-Définition en une phrase : MySQL est un système de gestion de base de données relationnelle qui permet de stocker et organiser durablement les données.
+Découpage du travail — Sprint S5
+1. Mission globale
+Créer une page PHP modulaire qui charge 3 articles depuis un tableau PHP et les affiche sur la page d’accueil du Blog.
 
-Problème résolu pour le projet : MySQL permet de conserver les articles du Blog de manière permanente, contrairement aux données temporaires stockées en RAM.
-
-Mes 3 mots-clés : SGBDR — SQL — PDO sécurisé.
+2. Plan des sous-tâches
+Étape 1 — Préparer les données
+Action : Créer un tableau PHP contenant 3 articles.
+Fichier : data/articles.php
+Validation : Le tableau $articles contient 3 articles valides.
+Étape 2 — Créer une fonction
+Action : Créer une fonction qui reçoit un article et retourne son HTML.
+Fichier : includes/functions.php
+Validation : Le HTML contient le titre et le résumé de l’article.
+Étape 3 — Intégrer les articles
+Action : Inclure les fichiers nécessaires et utiliser une boucle foreach.
+Fichier : index.php
+Validation : Les 3 articles sont parcourus sans erreur PHP.
+Étape 4 — Effectuer les tests
+Action : Vérifier l’affichage dans le navigateur.
+Fichier : Navigateur Web
+Validation : Les 3 articles s’affichent correctement, sans erreur PHP.
+3. Vérification finale
+La dernière étape consiste à effectuer une recette visuelle pour vérifier que tous les articles sont correctement affichés sur la page d’accueil du Blog.
